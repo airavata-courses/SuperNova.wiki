@@ -1,12 +1,8 @@
-Designing & Planning
-* [Napkin Diagram](https://github.com/airavata-courses/SuperNova/wiki/Napkin-Diagram)
+* [Designing & Planning](https://github.com/airavata-courses/SuperNova/wiki/Designing-and-Planning)
 
-User Interface:
-* [UI Angular](https://github.com/airavata-courses/SuperNova/wiki/User-Interface:-Angular)
+* [User Interface](https://github.com/airavata-courses/SuperNova/wiki/User-Interface:-Angular)
 
-MicroService:
-* [User Api](https://github.com/airavata-courses/SuperNova/wiki/Microservice-A:-User-APi)
+* [MicroServices](https://github.com/airavata-courses/SuperNova/wiki/MicroServices)
 
-Gateway:
-* [Gateway Fast Api](https://github.com/airavata-courses/SuperNova/wiki/Gateway:-FastApi)
+* [Gateway](https://github.com/airavata-courses/SuperNova/wiki/Gateway:-FastApi)
 
