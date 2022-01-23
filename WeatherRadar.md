@@ -1,3 +1,6 @@
+Designing & Planning
+* [Napkin Diagram](https://github.com/airavata-courses/SuperNova/wiki/Napkin-Diagram)
+
 User Interface:
 * [UI Angular](https://github.com/airavata-courses/SuperNova/wiki/User-Interface:-Angular)
 
@@ -6,3 +9,4 @@ MicroService:
 
 Gateway:
 * [Gateway Fast Api](https://github.com/airavata-courses/SuperNova/wiki/Gateway:-FastApi)
+
