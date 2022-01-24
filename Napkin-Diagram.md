@@ -1,1 +1,1 @@
-![Napkin Diagram](https://github.com/airavata-courses/SuperNova/blob/wiki-data/wiki/wiki_images/napkinDaigram.jpg)
+![Napkin Diagram](https://github.com/airavata-courses/SuperNova/blob/dev-wiki-data/wiki/wiki_images/napkinDaigram.jpg)
