@@ -1,0 +1,1 @@
+![user dashboard wireframe](https://github.com/airavata-courses/SuperNova/blob/dev-wiki-data/userDashboard.jpg)
