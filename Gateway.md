@@ -1,1 +1,1 @@
-*[Gateway API](https://github.com/airavata-courses/SuperNova/wiki/Gateway-API)
+* [Gateway API](https://github.com/airavata-courses/SuperNova/wiki/Gateway-API)
