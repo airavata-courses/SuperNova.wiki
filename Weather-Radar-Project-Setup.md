@@ -3,12 +3,12 @@ PROJECT SETUP:
 > Please make sure below ports are available and not already used by another process.
 > If so , kill them before proceeding with the setup.
 
-> Angular UI : Port 4200
-> Api Gateway : Port 4300
-> Weather Cache Service: Port 4400
-> Weather Api:Port 4600
-> Docker Redis: Port 6379
-> User Api: Port 4700
+> Angular UI : Port 4200<br>
+> Api Gateway : Port 4300<br>
+> Weather Cache Service: Port 4400<br>
+> Weather Api:Port 4600<br>
+> Docker Redis: Port 6379<br>
+> User Api: Port 4700<br>
 
 >Prerequisites: Docker desktop application must be installed.
 
