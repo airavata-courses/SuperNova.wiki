@@ -12,18 +12,18 @@ PROJECT SETUP:
 
 >Prerequisites: Docker desktop application must be installed.
 
-* Step 0: git clone -b main-project1 git@github.com:airavata-courses/SuperNova.git
+* Step 0.0: git clone -b main-project1 git@github.com:airavata-courses/SuperNova.git
 
-* Step 1: cd SuperNova/Project1-WeatherRadar/
+* Step 0.1: cd SuperNova/Project1-WeatherRadar/
 
-* Step 2: (Create Network if not already created)<br>
+* Step 0.2: (Create Network if not already created)<br>
   docker network create weather-radar-net
 
 * Step 1: Build WeatherApi<br>
   cd weather-api<br>
   docker build -t supernova/weather-radar-api-app .
 
-* Step 2: Run Weather Api Service
+* Step 2: Run Weather Api Service<br>
   docker run -d --net weather-radar-net --name weather-radar-api-app -p 4600:4600/tcp supernova/weather-radar-api-app:latest<br>
   cd ..<br>
 
