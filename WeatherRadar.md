@@ -1,4 +1,4 @@
-* [Designing & Planning](https://github.com/airavata-courses/SuperNova/wiki/Designing-and-Planning)
+### [Designing & Planning](https://github.com/airavata-courses/SuperNova/wiki/Designing-and-Planning)
 
 * [User Interface](https://github.com/airavata-courses/SuperNova/wiki/User-Interface:-Angular)
 
