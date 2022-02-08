@@ -19,48 +19,57 @@ PROJECT SETUP:
 * Step 0.2: (Create Network if not already created)<br>
   docker network create weather-radar-net
 
-* Step 1: Build WeatherApi<br>
+* Step 1.1: Change Directory<br>
   cd weather-api<br>
+* Step 1.2: Build WeatherApi<br>
   docker build -t supernova/weather-radar-api-app .
 
-* Step 2: Run Weather Api Service<br>
+* Step 2.1: Run Weather Api Service<br>
   docker run -d --net weather-radar-net --name weather-radar-api-app -p 4600:4600/tcp supernova/weather-radar-api-app:latest<br>
+* Step 2.2: Change Directory<br>
   cd ..<br>
 
 * Step 3: Pull Redis Image<br>
   docker pull redis
 
-* Step 4: Run Redis Image<br>
+* Step 4.1: Redis Clean Volumnes<br>
   docker system prune --all --force --volumes<br>
+* Step 4.2: Run Redis Image<br>
   docker run -d --net weather-radar-net --name weather-cache-redis -p 6379:6379 -d redis --save 60 1 --loglevel warning
 
-* Step 5: Build weather cache app<br>
+* Step 5.1: Change Directory<br>
   cd weather-cache<br>
+* Step 5.2: Build weather cache app<br>
   docker build -t supernova/weather-cache-app .
 
-* Step 6: Run weather cache app<br>
+* Step 6.1: Run weather cache app<br>
   docker run -d --net weather-radar-net --name weather-cache-app -p 4400:4400/tcp supernova/weather-cache-app:latest<br>
+* Step 6.2: Change Directory<br>
   cd ..
 
-* Step 7: Build User Api<br>
+* Step 7.1: Change Directory<br>
   cd user-Api<br>
+* Step 7.2: Build User Api<br>
   docker build -t supernova/user-api-app .
 
-* Step 8: Run User Api<br>
+* Step 8.1: Run User Api<br>
   docker run -d --net weather-radar-net --name user-api-app  -p 4700:4700/tcp supernova/user-api-app:latest<br>
+* Step 8.2: Change Directory<br>
   cd ..
 
-
-* Step 9: Build gateway service<br>
+* Step 9.1: Change Directory<br>
   cd weather-radar-gateway<br>
+* Step 9.2: Build gateway service<br>
   docker build -t supernova/weather-radar-gateway-app .
 
-* Step 10: Run gateway service<br>
+* Step 10.1: Run gateway service<br>
   docker run -d  --net weather-radar-net --name weather-radar-gateway-app -p 4300:4300/tcp supernova/weather-radar-gateway-app:latest<br>
+* Step 10.2: Change Directory<br>
   cd ..
 
-* Step 11: Build Weather Radar UI<br>
+* Step 11.1: Change Directory<br>
   cd weather-radar-ui<br>
+* Step 11.2: Build Weather Radar UI<br>
   docker build -t supernova/weather-radar-ui-app .
 
 * Step 12: Run Weather Radar UI<br>
