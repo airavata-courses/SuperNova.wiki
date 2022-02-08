@@ -4,7 +4,7 @@
 
 * ### [MicroServices](https://github.com/airavata-courses/SuperNova/wiki/MicroServices)
 
-* ### [Gateway](https://github.com/airavata-courses/SuperNova/wiki/Gateway:-FastApi)
+* ### [Gateway](https://github.com/airavata-courses/SuperNova/wiki/Gateway-Node-JS)
 
 * ### [Project Setup](https://github.com/airavata-courses/SuperNova/wiki/Weather-Radar-Project-Setup)
 
