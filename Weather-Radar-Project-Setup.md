@@ -10,22 +10,22 @@ PROJECT SETUP:
 >Docker Redis: Port 6379
 >User Api: Port 4700
 
-Prerequisites: Docker desktop application must be installed.
+>Prerequisites: Docker desktop application must be installed.
 
-Step 0: git clone -b main-project1 git@github.com:airavata-courses/SuperNova.git
+* Step 0: git clone -b main-project1 git@github.com:airavata-courses/SuperNova.git
 
-Step 1: cd SuperNova/Project1-WeatherRadar/
+* Step 1: cd SuperNova/Project1-WeatherRadar/
 
-Step 2: (Create Network if not already created)
-docker network create weather-radar-net
+* Step 2: (Create Network if not already created)<br>
+  docker network create weather-radar-net
 
-Step 1: Build WeatherApi
-cd weather-api
-docker build -t supernova/weather-radar-api-app .
+* Step 1: Build WeatherApi
+  cd weather-api
+  docker build -t supernova/weather-radar-api-app .
 
-Step 2: Run Weather Api Service
-docker run -d --net weather-radar-net --name weather-radar-api-app -p 4600:4600/tcp supernova/weather-radar-api-app:latest
-cd ..
+* Step 2: Run Weather Api Service
+  docker run -d --net weather-radar-net --name weather-radar-api-app -p 4600:4600/tcp supernova/weather-radar-api-app:latest
+  cd ..
 
 Step 3: Pull Redis Image
 docker pull redis
