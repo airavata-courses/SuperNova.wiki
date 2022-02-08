@@ -6,3 +6,5 @@
 
 * [Gateway](https://github.com/airavata-courses/SuperNova/wiki/Gateway:-FastApi)
 
+* [Project Setup](https://github.com/airavata-courses/SuperNova/wiki/Weather-Radar-Project-Setup)
+
