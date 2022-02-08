@@ -1,0 +1,3 @@
+**Get endpoint : **
+
+/weatherApi/plot 
