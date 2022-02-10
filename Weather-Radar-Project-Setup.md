@@ -12,7 +12,7 @@ PROJECT SETUP:
 
 >Prerequisites: Docker desktop application must be installed.
 
-* Step 0.0: git clone -b main-project1 git@github.com:airavata-courses/SuperNova.git
+* Step 0.0: git clone -b main-project1 https://github.com/airavata-courses/SuperNova.git
 
 * Step 0.1: cd SuperNova/Project1-WeatherRadar/
 
