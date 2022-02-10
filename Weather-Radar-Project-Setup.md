@@ -35,7 +35,7 @@ PROJECT SETUP:
 * Step 4.1: Redis Clean Volumnes<br>
   docker system prune --all --force --volumes<br>
 * Step 4.2: Run Redis Image<br>
-  docker run -d --net weather-radar-net --name weather-cache-redis -p 6379:6379 -d redis --save 60 1 --loglevel warning
+  docker run -d --net weather-radar-net --name weather-cache-redis -p 6379:6379 -d redis --save 60 1
 
 * Step 5.1: Change Directory<br>
   cd weather-cache<br>
