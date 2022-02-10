@@ -76,3 +76,5 @@ PROJECT SETUP:
   docker run -d --net weather-radar-net --name weather-radar-ui-app -p 4200:4200/tcp supernova/weather-radar-ui-app:latest
 
 > Note:  Wait for 1 min, till angular ui gets compiled and runs inside docker.
+
+* [For User Guide Click Here](https://github.com/airavata-courses/SuperNova/blob/dev-wiki-data/wiki/wiki_images/Functional%20Specification.pdf)
