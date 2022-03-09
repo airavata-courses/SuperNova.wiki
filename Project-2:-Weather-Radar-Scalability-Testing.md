@@ -1,1 +1,1 @@
-![](https://github.com/airavata-courses/SuperNova/blob/main-project2/Project2-WeatherRadar-Scalability/Project%20Scalability%20Report.pdf)
+[WeatherRadar-Scalability-Project-Scalability-Report](https://github.com/airavata-courses/SuperNova/blob/main-project2/Project2-WeatherRadar-Scalability/Project%20Scalability%20Report.pdf)
