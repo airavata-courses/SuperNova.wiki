@@ -1,10 +1,10 @@
 Rancher: https://supernova-rancher.duckdns.org:32748/
-***
-
 username: admin
-***
-
 password: supernova@---
+***
+Keycloak URL: https://supernova-keycloak.duckdns.org/auth/
+username: admin
+password: 5UNxkuPOWnalEg==
 ***
 
 supernova_project4_custos_1 <br>
