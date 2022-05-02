@@ -7,6 +7,8 @@ username: admin <br>
 password: 5UNxkuPOWnalEg==<br>
 ***
 
+Vault: https://js-156-74.jetstream-cloud.org/ui/
+
 supernova_project4_custos_1 <br>
 - Master Node <br>
 sudo docker run -d --privileged --restart=unless-stopped --net=host -v /etc/kubernetes:/etc/kubernetes -v /var/run:/var/run rancher/rancher-agent:v2.5.5 --server https://js2-154-122.jetstream-cloud.org:30366 --token xp2jlm7qddpxl6m424p9f4c2c526xcvpfztnfpln7p6k4fk5bhjxrl --node-name master --address 149.165.155.170 --etcd --controlplane —worker
