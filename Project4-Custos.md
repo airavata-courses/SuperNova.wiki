@@ -8,7 +8,10 @@ password: 5UNxkuPOWnalEg==<br>
 ***
 
 Vault: https://supernova-keycloak.duckdns.org/ui/ <br>
-Token: s.xH65c8Q9xv94smt66EJrnwP8
+Token: s.xH65c8Q9xv94smt66EJrnwP8 <br>
+
+SSH_KEY: custos_ssh<br>
+SSH_PASS: supernova---<br>
 
 supernova_project4_custos_1 <br>
 - Master Node <br>
