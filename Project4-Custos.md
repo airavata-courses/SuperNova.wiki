@@ -16,8 +16,54 @@ SSH_PASS: supernova---<br>
 
 ***
 
-Scalability Report:
+## Scalability Report:
 
-API: IdentityManagement
-Thread: 10
-Report: http://supernova-rancher.duckdns.org:9000/GroupManagement-10/
+### API: IdentityManagement<br>
+* Thread: 10<br>
+* Report: http://supernova-rancher.duckdns.org:9000/IdentityManagement-10/
+
+* Thread: 50<br>
+* Report: http://supernova-rancher.duckdns.org:9000/IdentityManagement-50/
+
+* Thread: 100<br>
+* Report: http://supernova-rancher.duckdns.org:9000/IdentityManagement-100/
+
+### API: UserManagement<br>
+* Thread: 10<br>
+* Report: http://supernova-rancher.duckdns.org:9000/UserManagement-10/
+
+* Thread: 50<br>
+* Report: http://supernova-rancher.duckdns.org:9000/UserManagement-50/
+
+* Thread: 100<br>
+* Report: http://supernova-rancher.duckdns.org:9000/UserManagement-100
+
+### API: GroupManagement<br>
+* Thread: 10<br>
+* Report: http://supernova-rancher.duckdns.org:9000/GroupManagement-10/
+
+* Thread: 50<br>
+* Report: http://supernova-rancher.duckdns.org:9000/GroupManagement-50/
+
+* Thread: 100<br>
+* Report: http://supernova-rancher.duckdns.org:9000/GroupManagement-100/
+
+### API: SecretManagement<br>
+* Thread: 10<br>
+* Report: http://supernova-rancher.duckdns.org:9000/SecretManagement-10/
+
+* Thread: 50<br>
+* Report: http://supernova-rancher.duckdns.org:9000/SecretManagement-50/
+
+* Thread: 100<br>
+* Report: http://supernova-rancher.duckdns.org:9000/SecretManagement-100/
+
+### API: SharingManagement and AuditLogs<br>
+* Thread: 10<br>
+* Report: http://supernova-rancher.duckdns.org:9000/SharingManagementAudit-10/
+
+* Thread: 50<br>
+* Report: http://supernova-rancher.duckdns.org:9000/SharingManagementAudit-50/
+
+* Thread: 100<br>
+* Report: http://supernova-rancher.duckdns.org:9000/SharingManagementAudit-100/
