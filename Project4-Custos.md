@@ -20,4 +20,4 @@ Scalability Report:
 
 API: IdentityManagement
 Thread: 10
-Report: 
+Report: http://supernova-rancher.duckdns.org:9000/GroupManagement-10/
