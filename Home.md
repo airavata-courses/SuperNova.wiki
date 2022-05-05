@@ -7,4 +7,3 @@
 ### Project 3 - [CD on Jetstream, add support for NASA MERRA Data Exploration](https://github.com/airavata-courses/SuperNova/wiki/Project-3:-CD-on-Jetstream,-add-support-for-NASA-MERRA-Data-Exploration)
 
 
-### Project 4 - [Case Study - Custos Scalability](https://github.com/airavata-courses/SuperNova/wiki/Project4-Custos)
