@@ -336,6 +336,12 @@ Save the setting.xml file:
 ```
 :wq!
 ```
+
+GO BACK to airvata-custos folder to perform further steps
+```
+cd -
+```
+
 Build code
 
 ```
@@ -356,7 +362,8 @@ mvn antrun:run -P scp-to-remote`
 
 Custos deployed on dev:
 
-**Add Screenshot**
+<img width="1160" alt="Screen Shot 2022-05-05 at 8 23 59 PM" src="https://user-images.githubusercontent.com/24473558/167047364-3d453405-7e9c-4f72-85ef-87cf50074ac0.png">
+
 
 Run the following command now once your dev Custos pods are running:
 
@@ -398,7 +405,8 @@ sudo mvn antrun:run -P scp-to-remote
 
 Custos deployed with 2 staging and rest dev pods:
 
-**Add Screenshot**
+
+<img width="1160" alt="Screen Shot 2022-05-05 at 8 23 59 PM" src="https://user-images.githubusercontent.com/24473558/167047377-5fa18f84-ccc4-4a71-8ac1-e7cf52fab1bb.png">
 
 ## Final step
 
