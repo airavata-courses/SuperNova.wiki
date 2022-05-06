@@ -414,22 +414,22 @@ Enable new engines named "secret" select v1 and "resourcesecret" also with v1. P
 
 ```
 {
-    ``"client_name":"dsdummiesproj",``
-    ``"requester_email":"umasharm@iu.edu",``
-    ``"admin_username":"umang",``
-    ``"admin_first_name":"Umang",``
-    ``"admin_last_name":"Sharma",``
-    ``"admin_email":"umasharm@iu.edu",``
-    ``"contacts":["umangmsharma@gmail.com","email2@gmail.com"],``
-    ``"redirect_uris":["http://localhost:8080/callback*",``
-    ``"{hostname}/callback*"],``
-    ``"scope":"openid profile email org.cilogon.userinfo",``
-    ``"domain":"{hostname}",``
-    ``"admin_password":"dsdummies",``
-    ``"client_uri":"https:{hostname}",``
-    ``"logo_uri":"https:{hostname}",``
-    ``"application_type":"web",``
-    ``"comment":"Custos super tenant for production"``
+    "client_name":"supernova",
+    "requester_email":"sdarwant@iu.edu",
+    "admin_username":"supernovaadmin",
+    "admin_first_name":"Sanket",
+    "admin_last_name":"Darwante",
+    "admin_email":"sdarwant@iu.edu",
+    "contacts":["sssalvi@iu.edu","ricjha@iu.edu"],
+    "redirect_uris":["http://localhost:8080/callback*",
+    "https://{host_name}/callback*"],
+    "scope":"openid profile email org.cilogon.userinfo",
+    "domain":"host_name",
+    "admin_password":"supernova@007",
+    "client_uri":"host_name",
+    "logo_uri":"host_name",
+    "application_type":"web",
+    "comment":"Custos super tenant for production"
 }
 ```
 
