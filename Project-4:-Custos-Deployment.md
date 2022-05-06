@@ -291,6 +291,7 @@ comment lines 225-249
 5. Create folder custos/artifacts in home directory of master and give 777 permission
 
 6. Create a new Jetstream instance where you shall be running the next steps as it doesn't works on local.
+[Note: Do not install any system or VM for further steps which has kubernetes install.]
 
 7. On the new instance , execute the following commands:
 
@@ -309,7 +310,32 @@ Login Docker
 ```
 docker login
 ```
+Go to .m2 folder
+```
+cd ~/.m2
+vim setting.xml
+```
+Paste this contain in console [update the docker hub uername password
+```
+<settings xmlns="http://maven.apache.org/SETTINGS/1.0.0"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.0.0
+                    http://maven.apache.org/xsd/settings-1.0.0.xsd">
 
+<servers>
+    <server>
+      <id>docker.io</id>
+      <username>CHANGE_ME</username>
+      <password>CHANGE_ME</password>
+    </server>
+</servers>
+</settings>
+```
+
+Save the setting.xml file: 
+```
+:wq!
+```
 Build code
 
 ```
