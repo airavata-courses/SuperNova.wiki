@@ -1,13 +1,9 @@
-_Thanks to team scapsulators, team DSDummies, and team Terra for their valuable insights. By referring to their instructions we deployed Custos successfully._
+_Thanks to isuru, TAs and team scapsulators, team DSDummies, and team Terra for their valuable insights. All this wiki instructions and isuru guidance helped us to deployed Custos successfully._
 # Deploying Custos on Jetstream 2 cloud
 * Spawn four instances on Jetstream 2 of medium size
 * Install Rancher on one of the instances
 ***
 To install Rancher please refer to our peer team Terra's writeup: https://github.com/airavata-courses/terra/wiki/Installing-Rancher---Step--1
-
-The only difference is that it is Jetstream 1, so you would need to generate the ssh password yourself using
-* sudo passwd "username"<br>
-Replace your username in the above command
 
 * Make a k8s cluster: Please refer to https://github.com/airavata-courses/terra/wiki/Step-2:-Setting-up-Kubernetes-cluster-using-Rancher
 
@@ -61,10 +57,6 @@ kubectl get all -n cert-manager
 
 All the pods should be in the running phase. If not, there would be an error so check the kubectl logs to debug the issue.
 
-It should look like this:
-
-**Add Screenshot**
-
 ### Create ClusterIssuer
 
 ```
@@ -89,19 +81,11 @@ Create PVs Create three PVs for each mount point /bitnami/postgresql
 kubectl apply -f pv.yaml,pv1.yaml,pv2.yaml
 ```
 
-**Check output:**
-
-**Add Screenshot**
-
 Then deploy PostgreSQL
 
 ```
 helm install keycloak-db-postgresql bitnami/postgresql -f values.yaml -n keycloak --version 10.12.3
 ```
-
-Check output:
-
-**Add Screenshot**
 
 ```
 cd ..
@@ -131,10 +115,6 @@ kubectl apply -f custos-keycloak.yaml -n keycloak
 kubectl apply -f ingress.yaml -n keycloak
 ```
 
-**Check output:**
-
-**Add Screenshot**
-
 user: admin
 
 Get admin password.
@@ -163,10 +143,6 @@ kubectl apply -f storage.yaml
 helm install consul hashicorp/consul --version 0.31.1 -n vault --values config.yaml
 ```
 
-**Check output:**
-
-**Add Screenshot**
-
 ## Deploy vault
 
 ```
@@ -184,8 +160,6 @@ kubectl apply -f ingress.yaml -n vault
 
 At this point, your output should something like this:
 
-**Add Screenshot**
-
 * Follow instructions in UI which is hosted on 443 to generate vault token.
 
 * Put in 5 and 3 to initialize the keys. It would generate 5 keys, and download the keys in the file.
@@ -194,17 +168,11 @@ At this point, your output should something like this:
 
 After this step, your UI should look like:
 
-**Add Screenshot**
-
 The root_token to be used would be found at the end of the file you downloaded.
 
 * Other way to do (if you don't want to follow through the UI instructions ): Follow step 4 and step 5 from this: https://dwops.com/blog/deploy-hashicorp-vault-on-kubernetes-using-helm/
 
 * You shall see the vault-0 pod in the vault namespace change from 0/1 to 1/1 Ready phase.
-
-**Check output for unsealed vault:**
-
-**Add Screenshot**
 
 ## Deploy MySQL
 
@@ -213,17 +181,9 @@ cd mysql
 kubectl apply -f pv.yaml,pv1.yaml
 ```
 
-**Check output:**
-
-**Add Screenshot**
-
 ```
 helm install mysql bitnami/mysql -f values.yaml -n custos --version 8.8.8
 ```
-
-**Check output:**
-
-**Add Screenshot**
 
 ## Deploy custos
 
