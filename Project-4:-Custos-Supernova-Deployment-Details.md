@@ -8,8 +8,8 @@ Jetstream Instance:<br>
 
 ***
 Rancher: https://supernova-rancher.duckdns.org:32748/<br>
-username: developer
-password: developer
+username: developer <br>
+password: developer <br>
 ***
 Keycloak URL: https://supernova-keycloak.duckdns.org/auth/<br>
 ***
